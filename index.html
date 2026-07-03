@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>1001 种户外运动 · 1001 Outdoor Sports</title>
+<meta name="description" content="按运动家族分类，精选并展示世界上 1001 种户外运动，从徒步到翼装飞行。A curated bilingual gallery of 1001 outdoor sports, from hiking to wingsuit flying.">
+<meta name="theme-color" content="#0c1512">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2316a34a'/%3E%3Ctext x='16' y='23' font-size='18' text-anchor='middle'%3E%E2%9B%B0%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div class="header-title">
+      <h1><span class="t-main">1001</span><span id="t-sub">种户外运动</span></h1>
+      <p class="subtitle" id="t-subtitle">从山径徒步到翼装飞行的辽阔天地</p>
+    </div>
+    <div class="header-right">
+      <div class="header-stats">
+        <span class="stat"><strong id="shown-count">0</strong> <span id="t-sports">项</span></span>
+        <span class="stat"><strong id="disc-count">0</strong> <span id="t-discs">形式</span></span>
+      </div>
+      <button id="lang-toggle" class="lang-btn" title="语言 / Language">EN</button>
+    </div>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="search-wrap">
+    <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    <input type="text" id="search" placeholder="搜索名称、形式、环境…" autocomplete="off">
+    <button class="clear-btn" id="clear-search" title="清除">✕</button>
+  </div>
+  <div class="filter-row">
+    <select id="terrain-filter"><option value="">全部环境</option></select>
+    <select id="sort-filter" aria-label="排序">
+      <option value="default">默认</option>
+      <option value="name">按名称</option>
+      <option value="diff">按难度</option>
+      <option value="terrain">按环境</option>
+    </select>
+    <button id="random-btn" class="btn-accent">随机一项</button>
+  </div>
+</div>
+
+<nav class="cat-tabs" id="cat-tabs"></nav>
+
+<main class="gallery" id="gallery"></main>
+
+<div class="no-results" id="no-results" style="display:none">
+  <p id="t-noresults">未找到符合条件的运动</p>
+  <button id="reset-btn">重置筛选</button>
+</div>
+
+<div class="modal-overlay" id="modal" role="dialog" aria-modal="true" aria-label="运动详情">
+  <div class="modal-box">
+    <button class="modal-close" id="modal-close" aria-label="关闭">✕</button>
+    <div class="modal-content">
+      <div class="modal-img" id="modal-img"></div>
+      <div class="modal-info">
+        <div class="modal-cat-badge" id="modal-cat"></div>
+        <h2 id="modal-name"></h2>
+        <p class="modal-en" id="modal-en"></p>
+        <p class="modal-gear" id="modal-gear"></p>
+        <p class="modal-desc" id="modal-desc"></p>
+        <dl class="modal-meta">
+          <dt id="l-disc">形式</dt><dd id="modal-disc"></dd>
+          <dt id="l-diff">难度</dt><dd id="modal-diff"></dd>
+          <dt id="l-terrain">环境</dt><dd id="modal-terrain"></dd>
+        </dl>
+        <div class="modal-nav">
+          <button id="prev-sport">← 上一项</button>
+          <span id="modal-num"></span>
+          <button id="next-sport">下一项 →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <p id="t-footer">按运动家族分类，精选世界上的户外运动 · 建设中</p>
+</footer>
+
+<script defer src="sports.js"></script>
+<script defer src="app.js"></script>
+</body>
+</html>

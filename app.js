@@ -36,19 +36,19 @@
   // ---- i18n ----
   const I18N = {
     zh:{ sub:"种户外运动", subtitle:"从山径徒步到翼装飞行的辽阔天地", sports:"项", discs:"形式",
-         search:"搜索名称、形式、环境…", allTerrain:"全部环境", all:"全部",
+         search:"搜索名称、拼音、形式、环境…", allTerrain:"全部环境", all:"全部",
          sortDefault:"默认", sortName:"按名称", sortDiff:"按难度", sortTerrain:"按环境", random:"随机一项",
          noresults:"未找到符合条件的运动", reset:"重置筛选",
          lDisc:"形式", lDiff:"难度", lTerrain:"环境",
          prev:"← 上一项", next:"下一项 →",
-         footer:"按运动家族分类，精选世界上的户外运动 · 建设中", langbtn:"EN" },
+         footer:"按运动家族分类，精选世界上的户外运动", langbtn:"EN" },
     en:{ sub:" Outdoor Sports", subtitle:"From trail hikes to wingsuit flight—the vast outdoors", sports:"sports", discs:"forms",
          search:"Search name, form, terrain…", allTerrain:"All terrains", all:"All",
          sortDefault:"Default", sortName:"By name", sortDiff:"By difficulty", sortTerrain:"By terrain", random:"Random pick",
          noresults:"No sports match your filters", reset:"Reset filters",
          lDisc:"Form", lDiff:"Difficulty", lTerrain:"Terrain",
          prev:"← Prev", next:"Next →",
-         footer:"A curated gallery of the world's outdoor sports, by family · in progress", langbtn:"中" },
+         footer:"A curated gallery of the world's outdoor sports, organized by family", langbtn:"中" },
   };
   let lang = localStorage.getItem("outdoor-lang") || "zh";
 
@@ -60,6 +60,7 @@
   let filtered = [];
   let IMG = {};           // _images.json 清单：{id:{ok:true,...}}
   const hasImg = id => IMG[id] && IMG[id].ok;
+  let PY = {};            // _pinyin.json 拼音索引：{id:"tubu tu bu tb …"}
 
   // ---- elements ----
   const $ = id => document.getElementById(id);
@@ -106,7 +107,7 @@
       if(activeCat && s.cat!==activeCat) return false;
       if(terrainFilter && terrainOf(s)!==terrainFilter) return false;
       if(q){
-        const hay = `${s.name} ${s.name_en} ${s.disc} ${s.disc_en} ${s.gear} ${s.gear_en} ${s.terrain} ${s.terrain_en}`.toLowerCase();
+        const hay = `${s.name} ${s.name_en} ${s.disc} ${s.disc_en} ${s.gear} ${s.gear_en} ${s.terrain} ${s.terrain_en} ${PY[s.id]||""}`.toLowerCase();
         if(!hay.includes(q)) return false;
       }
       return true;
@@ -212,5 +213,8 @@
   });
 
   // ---- init ----
-  fetch("_images.json").then(r=>r.ok?r.json():{}).then(m=>{IMG=m||{};}).catch(()=>{}).finally(applyLang);
+  Promise.all([
+    fetch("_images.json").then(r=>r.ok?r.json():{}).then(m=>{IMG=m||{};}).catch(()=>{}),
+    fetch("_pinyin.json").then(r=>r.ok?r.json():{}).then(m=>{PY=m||{};}).catch(()=>{}),
+  ]).finally(applyLang);
 })();

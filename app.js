@@ -32,6 +32,17 @@
   };
   const diffLabel = s => (DIFF[s.diff]||DIFF[3])[lang];
   const diffPips = s => "●".repeat(s.diff) + "○".repeat(5-s.diff);
+  const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  // 收拾冗长的作者串（去「This photo was taken by…」/版权前缀，截到第一个句读，限长）
+  function shortAuthor(a){
+    if(!a) return "";
+    a = a.replace(/^\s*this\s+(photo|image|file|picture)\s+(was\s+)?(taken|created|made)\s+by\s+/i,"")
+         .replace(/^\s*(photo(graph)?\s+by\s+|©\s*|copyright\s+©?\s*)/i,"");
+    a = a.split(/\s*[,;·]\s*|\.(?=\s)|\bFeel free\b|\bTransferred\b|\bself-?made\b/i)[0].trim();
+    a = a.replace(/\s*\(\s*talk\s*\)\s*$/i,"").trim();
+    if(a.length>42) a = a.slice(0,40).trim()+"…";
+    return a;
+  }
 
   // ---- i18n ----
   const I18N = {
@@ -152,6 +163,20 @@
     box.style.setProperty("--cardc", m.color);
     if(hasImg(s.id)){ $("modal-img").innerHTML = `<img src="images/${s.id}.jpg" alt="${nameOf(s)}">`; }
     else { $("modal-img").innerHTML=""; $("modal-img").textContent = emojiFor(s); }
+    // 图片署名（Wikimedia / Wikipedia 许可要求）
+    const cr = hasImg(s.id) ? (IMG[s.id]||{}).credit : null;
+    const crEl = $("modal-credit");
+    if(cr && (cr.author!=="—" || cr.license!=="—")){
+      const parts = [];
+      const au = shortAuthor(cr.author);
+      if(au && au!=="—") parts.push(au);
+      if(cr.license && cr.license!=="—") parts.push(cr.license);
+      crEl.innerHTML = `<span class="cam">📷</span>${esc(parts.join(" · "))}`;
+      const link = cr.page || cr.licenseUrl;
+      if(link){ crEl.href = link; crEl.style.pointerEvents=""; }
+      else { crEl.removeAttribute("href"); }
+      crEl.title = (lang==="zh"?"图片来源 · ":"Image source · ") + esc(parts.join(" · "));
+    } else { crEl.innerHTML=""; crEl.removeAttribute("href"); }
     $("modal-cat").textContent = lang==="zh"?m.zh:m.en;
     $("modal-name").textContent = nameOf(s);
     $("modal-en").textContent = subOf(s);

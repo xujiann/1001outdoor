@@ -4,1595 +4,2936 @@
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Hiking_to_the_Ice_Lakes._San_Juan_National_Forest%2C_Colorado.jpg/960px-Hiking_to_the_Ice_Lakes._San_Juan_National_Forest%2C_Colorado.jpg",
 "title": "Hiking",
-"bytes": 303900
+"bytes": 303900,
+"credit": {
+"author": "Paxson Woelber",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Hiking_to_the_Ice_Lakes._San_Juan_National_Forest,_Colorado.jpg"
+}
 },
 "47": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Mavericks_Surf_Contest_2010b.jpg/960px-Mavericks_Surf_Contest_2010b.jpg",
 "title": "Surfing",
-"bytes": 142928
+"bytes": 142928,
+"credit": {
+"author": "Shalom Jacobovitz",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Mavericks_Surf_Contest_2010b.jpg"
+}
 },
 "51": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Kitesurfing_Sotavento.jpg/960px-Kitesurfing_Sotavento.jpg",
 "title": "Kiteboarding",
-"bytes": 132572
+"bytes": 132572,
+"credit": {
+"author": "Chrumps",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Kitesurfing_Sotavento.jpg"
+}
 },
 "133": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/6/62/Kite_skiing_by_Mt._Rundle%2C_Banff_N.P.%2C_AB%2C_Canada.jpg",
 "title": "Snowkiting",
-"bytes": 499201
+"bytes": 499201,
+"credit": {
+"author": "BrettA343",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Kite_skiing_by_Mt._Rundle,_Banff_N.P.,_AB,_Canada.jpg"
+}
 },
 "86": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Base_jump.webm/960px--Base_jump.webm.jpg",
 "title": "BASE jumping",
-"bytes": 79487
+"bytes": 79487,
+"credit": {
+"author": "Quest Films",
+"license": "CC BY 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Base_jump.webm"
+}
 },
 "87": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Wingsuit_Flying_over_Langar_Airfield_UK.jpg/960px-Wingsuit_Flying_over_Langar_Airfield_UK.jpg",
 "title": "Wingsuit flying",
-"bytes": 144989
+"bytes": 144989,
+"credit": {
+"author": "Wingsuiting",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Wingsuit_Flying_over_Langar_Airfield_UK.jpg"
+}
 },
 "120": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Caving2.jpg/960px-Caving2.jpg",
 "title": "Caving",
-"bytes": 241114
+"bytes": 241114,
+"credit": {
+"author": "Original uploader was Dave Bunnell at en.wikipedia",
+"license": "CC BY-SA 2.5",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+"page": "https://commons.wikimedia.org/wiki/File:Caving2.jpg"
+}
 },
 "183": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/RUD_2821_resize.JPG",
 "title": "Bog snorkelling",
-"bytes": 188239
+"bytes": 188239,
+"credit": {
+"author": "Rud-gr",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:RUD_2821_resize.JPG"
+}
 },
 "205": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/1/19/Municycle_Haid.jpg",
 "title": "Mountain unicycling",
-"bytes": 72980
+"bytes": 72980,
+"credit": {
+"author": "Weichenberger David at de.wikipedia",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Municycle_Haid.jpg"
+}
 },
 "222": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/0/0b/GoshawkFalconry.jpg",
 "title": "Falconry",
-"bytes": 28925
+"bytes": 28925,
+"credit": {
+"author": "Edited by Aubyn Trevor-Battye",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:GoshawkFalconry.jpg"
+}
 },
 "2": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/Backpacking_in_polish_carpathians_cm01.jpg",
 "title": "Backpacking (hiking)",
-"bytes": 103761
+"bytes": 103761,
+"credit": {
+"author": "Wojciech Kucharski",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Backpacking_in_polish_carpathians_cm01.jpg"
+}
 },
 "3": {
 "ok": true,
 "source": "disk",
 "bytes": 32598,
 "title": "Thru-hiking",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/6/65/Northterm.jpg",
+"credit": {
+"author": "Brakelight at English Wikipedia",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Northterm.jpg"
+}
 },
 "4": {
 "ok": true,
 "source": "disk",
 "bytes": 36958,
 "title": "Trail running",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/5/52/Kilian.jpg",
+"credit": {
+"author": "Pierre Thomas",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Kilian.jpg"
+}
 },
 "5": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/UTMB_2015.jpg/960px-UTMB_2015.jpg",
 "title": "Ultra-Trail du Mont-Blanc",
-"bytes": 291127
+"bytes": 291127,
+"credit": {
+"author": "BeatPitch",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:UTMB_2015.jpg"
+}
 },
 "6": {
 "ok": true,
 "source": "disk",
 "bytes": 194670,
 "title": "Skyrunning",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/6/68/SkyRace.jpg",
+"credit": {
+"author": "Office de tourisme Amélie les Bains from France",
+"license": "CC BY-SA 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:SkyRace.jpg"
+}
 },
 "7": {
 "ok": true,
 "source": "disk",
 "bytes": 25135,
 "title": "Orienteering",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/8/80/Tajfuto.jpg",
+"credit": {
+"author": "No machine-readable author provided. Mapmap~commonswiki assumed (based on cop…",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Tajfuto.jpg"
+}
 },
 "8": {
 "ok": true,
 "source": "disk",
 "bytes": 66670,
 "title": "Snowshoe",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Atlas_snowshoes.jpg",
+"credit": {
+"author": "—",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Atlas_snowshoes.jpg"
+}
 },
 "9": {
 "ok": true,
 "source": "commons",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Everest_base_camp_trek-0367.jpg/960px-Everest_base_camp_trek-0367.jpg",
 "title": "File:Everest base camp trek-0367.jpg",
-"bytes": 350628
+"bytes": 350628,
+"credit": {
+"author": "Nepal Trek Adventures",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Everest_base_camp_trek-0367.jpg"
+}
 },
 "10": {
 "ok": true,
-"source": "wiki",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Ways_of_St._James_in_Europe.png/960px-Ways_of_St._James_in_Europe.png",
-"title": "Camino de Santiago",
-"bytes": 363850
+"source": "commons",
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Camino_de_Santiago_%285364961214%29.jpg/960px-Camino_de_Santiago_%285364961214%29.jpg",
+"title": "File:Camino de Santiago (5364961214).jpg",
+"bytes": 144018,
+"credit": {
+"author": "Rocco Rossi",
+"license": "CC BY 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Camino_de_Santiago_(5364961214).jpg"
+}
 },
 "11": {
 "ok": true,
 "source": "commons",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Desert_Trekking.jpg/960px-Desert_Trekking.jpg",
 "title": "File:Desert Trekking.jpg",
-"bytes": 119056
+"bytes": 119056,
+"credit": {
+"author": "JSPhotography2016",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Desert_Trekking.jpg"
+}
 },
 "12": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Peary_Sledge_Party_and_Flags_at_the_Pole.jpg/960px-Peary_Sledge_Party_and_Flags_at_the_Pole.jpg",
 "title": "Polar exploration",
-"bytes": 199812
+"bytes": 199812,
+"credit": {
+"author": "Robert Edwin Peary (vermutet)",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Peary_Sledge_Party_and_Flags_at_the_Pole.jpg"
+}
 },
 "13": {
 "ok": true,
 "source": "commons",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Crater_rim%2C_Capulin_Volcano_-_panoramio.jpg/960px-Crater_rim%2C_Capulin_Volcano_-_panoramio.jpg",
 "title": "File:Crater rim, Capulin Volcano - panoramio.jpg",
-"bytes": 203315
+"bytes": 203315,
+"credit": {
+"author": "Phillip Stewart",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Crater_rim,_Capulin_Volcano_-_panoramio.jpg"
+}
 },
 "14": {
 "ok": true,
 "source": "disk",
 "bytes": 143582,
 "title": "River trekking",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Japan-_Niigata%2C_Minamiuonuma_Komekosawa_Sawanobori_2010.jpg/960px-Japan-_Niigata%2C_Minamiuonuma_Komekosawa_Sawanobori_2010.jpg",
+"credit": {
+"author": "Shiotsuki Acercreation",
+"license": "CC BY 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Japan-_Niigata,_Minamiuonuma_Komekosawa_Sawanobori_2010.jpg"
+}
 },
 "15": {
 "ok": true,
 "source": "disk",
 "bytes": 51626,
 "title": "Nordic walking",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Nordic-Walking-naturale.jpg",
+"credit": {
+"author": "Anwi at it.wikipedia",
+"license": "CC BY 2.5 it",
+"licenseUrl": "https://creativecommons.org/licenses/by/2.5/it/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Nordic-Walking-naturale.jpg"
+}
 },
 "16": {
 "ok": true,
 "source": "disk",
 "bytes": 127388,
 "title": "Walking in the United Kingdom",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Ivinghoe_Beacon_seen_from_The_Ridgeway.jpg/960px-Ivinghoe_Beacon_seen_from_The_Ridgeway.jpg",
+"credit": {
+"author": "Pointillist",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Ivinghoe_Beacon_seen_from_The_Ridgeway.jpg"
+}
 },
 "137": {
 "ok": true,
 "source": "disk",
 "bytes": 149313,
 "title": "Rogaining",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/8/85/HFsummit2001.jpg",
+"credit": {
+"author": "Mediocre rogainer at English Wikipedia",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:HFsummit2001.jpg"
+}
 },
 "17": {
 "ok": true,
 "source": "disk",
 "bytes": 281510,
 "title": "Sport climbing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Adam_Ondra_climbing_Silence_9c_by_PAVEL_BLAZEK_3.jpg/960px-Adam_Ondra_climbing_Silence_9c_by_PAVEL_BLAZEK_3.jpg",
+"credit": {
+"author": "Pavel Blazek",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Adam_Ondra_climbing_Silence_9c_by_PAVEL_BLAZEK_3.jpg"
+}
 },
 "18": {
 "ok": true,
 "source": "disk",
 "bytes": 485952,
 "title": "Traditional climbing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/New_River_Gorge_-_Supercrack_-_1.jpg/960px-New_River_Gorge_-_Supercrack_-_1.jpg",
+"credit": {
+"author": "Jarek Tuszyński",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:New_River_Gorge_-_Supercrack_-_1.jpg"
+}
 },
 "19": {
 "ok": true,
 "source": "disk",
 "bytes": 370431,
 "title": "Bouldering",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/9/98/Bouldering.jpg",
+"credit": {
+"author": "Ram Sripracha ( talk · contribs )",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bouldering.jpg"
+}
 },
 "20": {
 "ok": true,
 "source": "disk",
 "bytes": 97562,
 "title": "Big wall climbing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Craig_DeMartino_on_Zodiac_on_El_Capitan.jpg",
+"credit": {
+"author": "Mikey Schaefer",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Craig_DeMartino_on_Zodiac_on_El_Capitan.jpg"
+}
 },
 "21": {
 "ok": true,
 "source": "disk",
 "bytes": 339407,
 "title": "Mountaineering",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/M_Rainier.jpg/960px-M_Rainier.jpg",
+"credit": {
+"author": "Troymason",
+"license": "CC BY 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:M_Rainier.jpg"
+}
 },
 "22": {
 "ok": true,
 "source": "disk",
 "bytes": 446698,
 "title": "Alpine climbing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Hinterstoisserquergang.JPG/960px-Hinterstoisserquergang.JPG",
+"credit": {
+"author": "Franz-alpin",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Hinterstoisserquergang.JPG"
+}
 },
 "23": {
 "ok": true,
 "source": "disk",
 "bytes": 111382,
 "title": "Expedition climbing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Summit_camp_of_mount_everest.JPG/960px-Summit_camp_of_mount_everest.JPG",
+"credit": {
+"author": "Sanjay Kodain Mountaineer",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Summit_camp_of_mount_everest.JPG"
+}
 },
 "24": {
 "ok": true,
 "source": "disk",
 "bytes": 366456,
 "title": "Ice climbing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Xaver_Bongard_in_der_Breitwangflue.jpg/960px-Xaver_Bongard_in_der_Breitwangflue.jpg",
+"credit": {
+"author": "Thomas Ulrich",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Xaver_Bongard_in_der_Breitwangflue.jpg"
+}
 },
 "25": {
 "ok": true,
 "source": "disk",
 "bytes": 58810,
 "title": "Mixed climbing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/6/69/Piratescove.jpg",
+"credit": {
+"author": "Rpbase",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Piratescove.jpg"
+}
 },
 "26": {
 "ok": true,
 "source": "disk",
 "bytes": 299258,
 "title": "Via ferrata",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Climber_on_fixed_rope_route_Piz_Mitgel_2.jpg/960px-Climber_on_fixed_rope_route_Piz_Mitgel_2.jpg",
+"credit": {
+"author": "Savognin Tourismus",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Climber_on_fixed_rope_route_Piz_Mitgel_2.jpg"
+}
 },
 "27": {
 "ok": true,
 "source": "disk",
 "bytes": 202580,
 "title": "Free solo climbing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Robi-Bosh-Alain-Robert.jpg",
+"credit": {
+"author": "Emmanuel Aguirre, Robi Bosh",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Robi-Bosh-Alain-Robert.jpg"
+}
 },
 "28": {
 "ok": true,
 "source": "disk",
 "bytes": 443105,
 "title": "Deep-water soloing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Natalija_Gros_in_Kamenjak%2C_Croatia%2C_2009_photo_Jure_Breceljnik.jpg/960px-Natalija_Gros_in_Kamenjak%2C_Croatia%2C_2009_photo_Jure_Breceljnik.jpg",
+"credit": {
+"author": "Jure Breceljnik",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Natalija_Gros_in_Kamenjak,_Croatia,_2009_photo_Jure_Breceljnik.jpg"
+}
 },
 "29": {
 "ok": true,
 "source": "disk",
 "bytes": 192413,
 "title": "Speed climbing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Shanghai_2016_Jan_Kriz.jpg/960px-Shanghai_2016_Jan_Kriz.jpg",
+"credit": {
+"author": "Tomáš Binter",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Shanghai_2016_Jan_Kriz.jpg"
+}
 },
 "30": {
 "ok": true,
 "source": "disk",
 "bytes": 156060,
 "title": "Multi-pitch climbing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Matteo_Della_Bordella_Non_%C3%A8_un_paese_per_vecchi.jpg",
+"credit": {
+"author": "Ragni di Lecco",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Matteo_Della_Bordella_Non_%C3%A8_un_paese_per_vecchi.jpg"
+}
 },
 "31": {
 "ok": true,
 "source": "disk",
 "bytes": 474599,
 "title": "Abseiling",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Elizabeth_Furnace_-_Repeling.JPG/960px-Elizabeth_Furnace_-_Repeling.JPG",
+"credit": {
+"author": "Jarek Tuszyński",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Elizabeth_Furnace_-_Repeling.JPG"
+}
 },
 "32": {
 "ok": true,
 "source": "disk",
 "bytes": 453991,
 "title": "Tree climbing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Climbing_on_Palmyra_Tree_%28%E0%AE%AA%E0%AE%A9%E0%AF%88%E0%AE%AF%E0%AF%87%E0%AE%B1%E0%AF%8D%E0%AE%B1%E0%AE%AE%E0%AF%8D%29.jpg/960px-Climbing_on_Palmyra_Tree_%28%E0%AE%AA%E0%AE%A9%E0%AF%88%E0%AE%AF%E0%AF%87%E0%AE%B1%E0%AF%8D%E0%AE%B1%E0%AE%AE%E0%AF%8D%29.jpg",
+"credit": {
+"author": "Thamizhpparithi Maari",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Climbing_on_Palmyra_Tree_(%E0%AE%AA%E0%AE%A9%E0%AF%88%E0%AE%AF%E0%AF%87%E0%AE%B1%E0%AF%8D%E0%AE%B1%E0%AE%AE%E0%AF%8D).jpg"
+}
 },
 "138": {
 "ok": true,
 "source": "commons",
 "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Aiguille_du_Midi_-_Mountaineers_on_the_Cosmiques_Ridge.jpg",
 "title": "File:Aiguille du Midi - Mountaineers on the Cosmiques Ridge.jpg",
-"bytes": 201963
+"bytes": 201963,
+"credit": {
+"author": "Marti74",
+"license": "CC BY-SA 2.0 fr",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Aiguille_du_Midi_-_Mountaineers_on_the_Cosmiques_Ridge.jpg"
+}
 },
 "33": {
 "ok": true,
 "source": "disk",
 "bytes": 184279,
 "title": "Kayaking",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Woman_kayaking_on_a_turquoise_lake_%2851125937521%29.jpg/960px-Woman_kayaking_on_a_turquoise_lake_%2851125937521%29.jpg",
+"credit": {
+"author": "Guillaume Bonastre",
+"license": "CC BY 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Woman_kayaking_on_a_turquoise_lake_(51125937521).jpg"
+}
 },
 "34": {
 "ok": true,
 "source": "disk",
 "bytes": 259615,
 "title": "Whitewater kayaking",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/DuoWhitewaterKayak.jpg/960px-DuoWhitewaterKayak.jpg",
+"credit": {
+"author": "AFatalErrorOccurred",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:DuoWhitewaterKayak.jpg"
+}
 },
 "35": {
 "ok": true,
 "source": "disk",
 "bytes": 200555,
 "title": "Sea kayak",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Sea_Kayak.JPG/960px-Sea_Kayak.JPG",
+"credit": {
+"author": "Thruxton",
+"license": "CC BY 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Sea_Kayak.JPG"
+}
 },
 "36": {
 "ok": true,
 "source": "disk",
 "bytes": 221793,
 "title": "Canoeing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Finale_C1_200_m_f%C3%A9minin_Jeux_Olympiques_Paris_2024.jpg/960px-Finale_C1_200_m_f%C3%A9minin_Jeux_Olympiques_Paris_2024.jpg",
+"credit": {
+"author": "Felouch Kotek",
+"license": "CC0",
+"licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Finale_C1_200_m_f%C3%A9minin_Jeux_Olympiques_Paris_2024.jpg"
+}
 },
 "37": {
 "ok": true,
 "source": "disk",
 "bytes": 196276,
 "title": "Rafting",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Upstream_view_Colorado_River_approximatly_Mile_59.0.jpg/960px-Upstream_view_Colorado_River_approximatly_Mile_59.0.jpg",
+"credit": {
+"author": "RRFWTommartin",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Upstream_view_Colorado_River_approximatly_Mile_59.0.jpg"
+}
 },
 "38": {
 "ok": true,
 "source": "disk",
 "bytes": 124625,
 "title": "Standup paddleboarding",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/J%C3%A9r%C3%A9my-Massi%C3%A8re_stand-up-paddle_biscarrosse-2.JPG/960px-J%C3%A9r%C3%A9my-Massi%C3%A8re_stand-up-paddle_biscarrosse-2.JPG",
+"credit": {
+"author": "A.belloc",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:J%C3%A9r%C3%A9my-Massi%C3%A8re_stand-up-paddle_biscarrosse-2.JPG"
+}
 },
 "39": {
 "ok": true,
 "source": "disk",
 "bytes": 133215,
 "title": "Rowing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Portland_Pudgy_safety_dinghy%2C_rowing.JPG/960px-Portland_Pudgy_safety_dinghy%2C_rowing.JPG",
+"credit": {
+"author": "Poe artist",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Portland_Pudgy_safety_dinghy,_rowing.JPG"
+}
 },
 "40": {
 "ok": true,
 "source": "commons",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Dragon_boat_racing_at_Tempe_Town_Lake.jpg/960px-Dragon_boat_racing_at_Tempe_Town_Lake.jpg",
 "title": "File:Dragon boat racing at Tempe Town Lake.jpg",
-"bytes": 290765
+"bytes": 290765,
+"credit": {
+"author": "Rsparks3",
+"license": "CC0",
+"licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Dragon_boat_racing_at_Tempe_Town_Lake.jpg"
+}
 },
 "41": {
 "ok": true,
 "source": "disk",
 "bytes": 158477,
 "title": "Sailing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Regattafeld_vor_Laboe.jpg/960px-Regattafeld_vor_Laboe.jpg",
+"credit": {
+"author": "RThiele",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Regattafeld_vor_Laboe.jpg"
+}
 },
 "42": {
 "ok": true,
 "source": "disk",
 "bytes": 43447,
 "title": "Canoe slalom",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/8/85/Kanuslalom.jpg",
+"credit": {
+"author": "The original uploader was Spielkind at German Wikipedia . ( Original text: de…",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Kanuslalom.jpg"
+}
 },
 "43": {
 "ok": true,
 "source": "disk",
 "bytes": 168709,
 "title": "Surf kayaking",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Mcneil-surffest2007a.JPG/960px-Mcneil-surffest2007a.JPG",
+"credit": {
+"author": "WestCoast222",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Mcneil-surffest2007a.JPG"
+}
 },
 "44": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Tubing_on_Pleasant_Lake_MN.jpg/960px-Tubing_on_Pleasant_Lake_MN.jpg",
 "title": "Tubing (recreation)",
-"bytes": 184763
+"bytes": 184763,
+"credit": {
+"author": "Peter Opatrny",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tubing_on_Pleasant_Lake_MN.jpg"
+}
 },
 "45": {
 "ok": true,
 "source": "disk",
 "bytes": 206763,
 "title": "Canoe camping",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Kanutour_in_Finland.jpg/960px-Kanutour_in_Finland.jpg",
+"credit": {
+"author": "Kokkojärven Luonto",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Kanutour_in_Finland.jpg"
+}
 },
 "46": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/J%C3%A9r%C3%A9my-Massi%C3%A8re_stand-up-paddle_biscarrosse-2.JPG/960px-J%C3%A9r%C3%A9my-Massi%C3%A8re_stand-up-paddle_biscarrosse-2.JPG",
 "title": "Standup paddleboarding",
-"bytes": 124625
+"bytes": 124625,
+"credit": {
+"author": "A.belloc",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:J%C3%A9r%C3%A9my-Massi%C3%A8re_stand-up-paddle_biscarrosse-2.JPG"
+}
 },
 "134": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/J%C3%A9r%C3%A9my-Massi%C3%A8re_stand-up-paddle_biscarrosse-2.JPG/960px-J%C3%A9r%C3%A9my-Massi%C3%A8re_stand-up-paddle_biscarrosse-2.JPG",
 "title": "Standup paddleboarding",
-"bytes": 124625
+"bytes": 124625,
+"credit": {
+"author": "A.belloc",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:J%C3%A9r%C3%A9my-Massi%C3%A8re_stand-up-paddle_biscarrosse-2.JPG"
+}
 },
 "141": {
 "ok": true,
 "source": "commons",
 "src": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Paddle_Board_Yoga_%28cropped%29.JPG",
 "title": "File:Paddle Board Yoga (cropped).JPG",
-"bytes": 175003
+"bytes": 175003,
+"credit": {
+"author": "Elenajoy",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Paddle_Board_Yoga_(cropped).JPG"
+}
 },
 "142": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/VolvoOceanRace2006Yachts.jpg/960px-VolvoOceanRace2006Yachts.jpg",
 "title": "The Ocean Race",
-"bytes": 190856
+"bytes": 190856,
+"credit": {
+"author": "Jyothis",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:VolvoOceanRace2006Yachts.jpg"
+}
 },
 "143": {
 "ok": true,
 "source": "disk",
 "bytes": 183664,
 "title": "Open water swimming",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Bold_and_the_Beautiful_swim.jpg/960px-Bold_and_the_Beautiful_swim.jpg",
+"credit": {
+"author": "Wittylama",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bold_and_the_Beautiful_swim.jpg"
+}
 },
 "48": {
 "ok": true,
 "source": "commons",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Surfing_with_style_on_longboard.jpg/960px-Surfing_with_style_on_longboard.jpg",
 "title": "File:Surfing with style on longboard.jpg",
-"bytes": 140132
+"bytes": 140132,
+"credit": {
+"author": "Radness.com.au",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Surfing_with_style_on_longboard.jpg"
+}
 },
 "49": {
 "ok": true,
 "source": "disk",
 "bytes": 175786,
 "title": "Big wave surfing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/2010_mavericks_competition.jpg/960px-2010_mavericks_competition.jpg",
+"credit": {
+"author": "Shalom Jacobovitz",
+"license": "CC BY-SA 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:2010_mavericks_competition.jpg"
+}
 },
 "50": {
 "ok": true,
 "source": "disk",
 "bytes": 221436,
 "title": "Windsurfing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Hood_river_windsurfers_20060701_0759.jpeg/960px-Hood_river_windsurfers_20060701_0759.jpeg",
+"credit": {
+"author": "EncMstr",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hood_river_windsurfers_20060701_0759.jpeg"
+}
 },
 "52": {
 "ok": true,
 "source": "disk",
 "bytes": 85855,
 "title": "Wakeboarding",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/CH.ZG.Zug_Boardstock_2008-07-27_Wakeboarder_27_16x9-R_4K.jpg/960px-CH.ZG.Zug_Boardstock_2008-07-27_Wakeboarder_27_16x9-R_4K.jpg",
+"credit": {
+"author": "Roy Egloff",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:CH.ZG.Zug_Boardstock_2008-07-27_Wakeboarder_27_16x9-R_4K.jpg"
+}
 },
 "53": {
 "ok": true,
 "source": "disk",
 "bytes": 278487,
 "title": "Bodyboarding",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Bodyboarding_1_2007.jpg/960px-Bodyboarding_1_2007.jpg",
+"credit": {
+"author": "Bengt Nyman",
+"license": "CC BY 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bodyboarding_1_2007.jpg"
+}
 },
 "54": {
 "ok": true,
 "source": "disk",
 "bytes": 133352,
 "title": "Wing foiling",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Wing_foiling_in_Maui%2C_Hawaii.jpg/960px-Wing_foiling_in_Maui%2C_Hawaii.jpg",
+"credit": {
+"author": "Kirt Edblom",
+"license": "CC BY-SA 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Wing_foiling_in_Maui,_Hawaii.jpg"
+}
 },
 "55": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Surfboarding_in_Haukilahti.jpg/960px-Surfboarding_in_Haukilahti.jpg",
 "title": "Foilboard",
-"bytes": 121422
+"bytes": 121422,
+"credit": {
+"author": "JIP",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Surfboarding_in_Haukilahti.jpg"
+}
 },
 "56": {
 "ok": true,
 "source": "disk",
 "bytes": 186987,
 "title": "Water skiing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Water_skiing_on_the_yarra02.jpg/960px-Water_skiing_on_the_yarra02.jpg",
+"credit": {
+"author": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Canon 400mm f/5.6 L",
+"license": "GFDL 1.2",
+"licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+"page": "https://commons.wikimedia.org/wiki/File:Water_skiing_on_the_yarra02.jpg"
+}
 },
 "57": {
 "ok": true,
 "source": "disk",
 "bytes": 113074,
 "title": "Bodysurfing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Thomas_VanMelum_on_a_big_right_at_Boomer.jpg/960px-Thomas_VanMelum_on_a_big_right_at_Boomer.jpg",
+"credit": {
+"author": "—",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Thomas_VanMelum_on_a_big_right_at_Boomer.jpg"
+}
 },
 "58": {
 "ok": true,
 "source": "disk",
 "bytes": 389674,
 "title": "Scuba diving",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/2/29/Underwater_photograph_of_a_recreational_scuba_diver_in_Playa_del_Carmen_2006.jpg",
+"credit": {
+"author": "Soljaguar",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Underwater_photograph_of_a_recreational_scuba_diver_in_Playa_del_Carmen_2006.jpg"
+}
 },
 "59": {
 "ok": true,
 "source": "disk",
 "bytes": 636473,
 "title": "Freediving",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/7/71/Agata_Bogusz_wrakowe.png",
+"credit": {
+"author": "Agata Bogusz",
+"license": "Attribution",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Agata_Bogusz_wrakowe.png"
+}
 },
 "60": {
 "ok": true,
 "source": "disk",
 "bytes": 262701,
 "title": "Snorkeling",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Reef_snorkeler.jpg",
+"credit": {
+"author": "Masato Ikeda",
+"license": "CC BY 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Reef_snorkeler.jpg"
+}
 },
 "61": {
 "ok": true,
 "source": "disk",
 "bytes": 54963,
 "title": "Technical diving",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Trevor_Jackson_returns_from_SS_Kyogle.jpg",
+"credit": {
+"author": "Dr Lyn Turner",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Trevor_Jackson_returns_from_SS_Kyogle.jpg"
+}
 },
 "62": {
 "ok": true,
 "source": "disk",
 "bytes": 42003,
 "title": "Cave diving",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Cave_diver_running_a_reel.jpg",
+"credit": {
+"author": "Picture by Ryan Cantey",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Cave_diver_running_a_reel.jpg"
+}
 },
 "63": {
 "ok": true,
 "source": "disk",
 "bytes": 142657,
 "title": "Wreck diving",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/4/44/Diver_at_Hilma_Hooker_wreck.jpg",
+"credit": {
+"author": "Clark Anderson/Aquaimages",
+"license": "CC BY-SA 2.5",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+"page": "https://commons.wikimedia.org/wiki/File:Diver_at_Hilma_Hooker_wreck.jpg"
+}
 },
 "64": {
 "ok": true,
 "source": "disk",
 "bytes": 298261,
 "title": "Ice diving",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Plong%C3%A9e_sous_glace_VJ.JPG/960px-Plong%C3%A9e_sous_glace_VJ.JPG",
+"credit": {
+"author": "BoumPower",
+"license": "FAL",
+"licenseUrl": "http://artlibre.org/licence/lal/en",
+"page": "https://commons.wikimedia.org/wiki/File:Plong%C3%A9e_sous_glace_VJ.JPG"
+}
 },
 "65": {
 "ok": true,
 "source": "disk",
 "bytes": 54963,
 "title": "Deep diving",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Trevor_Jackson_returns_from_SS_Kyogle.jpg",
+"credit": {
+"author": "Dr Lyn Turner",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Trevor_Jackson_returns_from_SS_Kyogle.jpg"
+}
 },
 "66": {
 "ok": true,
 "source": "disk",
 "bytes": 80849,
 "title": "Spearfishing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/0/01/SpearfisherMonument.jpg",
+"credit": {
+"author": "Aleksey77Smirnov",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:SpearfisherMonument.jpg"
+}
 },
 "67": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Cenote_2.jpg/960px-Cenote_2.jpg",
 "title": "Cenote",
-"bytes": 403918
+"bytes": 403918,
+"credit": {
+"author": "Son of Groucho",
+"license": "CC BY 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Cenote_2.jpg"
+}
 },
 "135": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Olympic_parc_Munich_High_Diving_SV_Stadtwerke_0646.JPG/960px-Olympic_parc_Munich_High_Diving_SV_Stadtwerke_0646.JPG",
 "title": "High diving",
-"bytes": 158854
+"bytes": 158854,
+"credit": {
+"author": "Henning Schlottmann ( User:H-stt ) The production, editing or release of this…",
+"license": "CC BY 1.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/1.0",
+"page": "https://commons.wikimedia.org/wiki/File:Olympic_parc_Munich_High_Diving_SV_Stadtwerke_0646.JPG"
+}
 },
 "139": {
 "ok": true,
 "source": "disk",
 "bytes": 110042,
 "title": "Underwater photography",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/US_Navy_120209-N-XD935-302_Mass_Communication_Specialist_1st_Class_Shane_Tuck%2C_assigned_to_the_Expeditionary_Combat_Camera_Underwater_Photo_Team%2C_c.jpg/960px-US_Navy_120209-N-XD935-302_Mass_Communication_Specialist_1st_Class_Shane_Tuck%2C_assigned_to_the_Expeditionary_Combat_Camera_Underwater_Photo_Team%2C_c.jpg",
+"credit": {
+"author": "U.S. Navy photo by Mass Communication Specialist 1st Class Jayme Pastoric",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:US_Navy_120209-N-XD935-302_Mass_Communication_Specialist_1st_Class_Shane_Tuck,_assigned_to_the_Expeditionary_Combat_Camera_Underwater_Photo_Team,_c.jpg"
+}
 },
 "68": {
 "ok": true,
-"source": "disk",
-"bytes": 20938,
-"title": "Alpine skiing",
-"src": ""
+"source": "commons",
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Verena_Stuffer_downhill_racer.JPG/960px-Verena_Stuffer_downhill_racer.JPG",
+"title": "File:Verena Stuffer downhill racer.JPG",
+"bytes": 300793,
+"credit": {
+"author": "This Photo was taken by Wolfgang Moroder . Feel free to use my photos, but pl…",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Verena_Stuffer_downhill_racer.JPG"
+}
 },
 "69": {
 "ok": true,
 "source": "disk",
 "bytes": 138544,
 "title": "Snowboarding",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Snowboarding.jpg/960px-Snowboarding.jpg",
+"credit": {
+"author": "Ripley119",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Snowboarding.jpg"
+}
 },
 "70": {
 "ok": true,
 "source": "disk",
 "bytes": 108632,
 "title": "Cross-country skiing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Trip_to_Skorafjell_1.jpg/960px-Trip_to_Skorafjell_1.jpg",
+"credit": {
+"author": "Erik W. Kolstad",
+"license": "CC BY 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Trip_to_Skorafjell_1.jpg"
+}
 },
 "71": {
 "ok": true,
 "source": "disk",
 "bytes": 322189,
 "title": "Backcountry skiing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/BackcountryDownhill.JPG/960px-BackcountryDownhill.JPG",
+"credit": {
+"author": "James Heilman, MD",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:BackcountryDownhill.JPG"
+}
 },
 "72": {
 "ok": true,
 "source": "disk",
 "bytes": 46689,
 "title": "Ski touring",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Wdomenada2003b.jpg",
+"credit": {
+"author": "Photo taken by Andreube",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Wdomenada2003b.jpg"
+}
 },
 "73": {
 "ok": true,
-"source": "disk",
-"bytes": 22480,
-"title": "Freestyle skiing",
-"src": ""
+"source": "commons",
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Jump_at_Deer_Valley%27s.jpg/960px-Jump_at_Deer_Valley%27s.jpg",
+"title": "File:Jump at Deer Valley's.jpg",
+"bytes": 254474,
+"credit": {
+"author": "a4gpa",
+"license": "CC BY-SA 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Jump_at_Deer_Valley%27s.jpg"
+}
 },
 "74": {
 "ok": true,
 "source": "disk",
 "bytes": 93246,
 "title": "Ski jumping",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/FIS_Ski_Weltcup_Titisee-Neustadt_2016_-_Peter_Prevc1.jpg/960px-FIS_Ski_Weltcup_Titisee-Neustadt_2016_-_Peter_Prevc1.jpg",
+"credit": {
+"author": "Taxiarchos228",
+"license": "FAL",
+"licenseUrl": "http://artlibre.org/licence/lal/en",
+"page": "https://commons.wikimedia.org/wiki/File:FIS_Ski_Weltcup_Titisee-Neustadt_2016_-_Peter_Prevc1.jpg"
+}
 },
 "75": {
 "ok": true,
 "source": "disk",
 "bytes": 125157,
 "title": "Biathlon",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Biathlon_Schalke.jpg",
+"credit": {
+"author": "—",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Biathlon_Schalke.jpg"
+}
 },
 "76": {
 "ok": true,
 "source": "disk",
 "bytes": 372123,
 "title": "Heliskiing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Wikipedia_heliskiihng_heliboarding.jpg",
+"credit": {
+"author": "The original uploader was Scarver at German Wikipedia .",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Wikipedia_heliskiihng_heliboarding.jpg"
+}
 },
 "77": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/BackcountryDownhill.JPG/960px-BackcountryDownhill.JPG",
 "title": "Backcountry skiing",
-"bytes": 322189
+"bytes": 322189,
+"credit": {
+"author": "James Heilman, MD",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:BackcountryDownhill.JPG"
+}
 },
 "78": {
 "ok": true,
 "source": "disk",
 "bytes": 146256,
 "title": "Snowmobile",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/SnowmobilesYellowstone.jpg/960px-SnowmobilesYellowstone.jpg",
+"credit": {
+"author": "(NPS Photo), uploaded by en:User:Great Scott .",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:SnowmobilesYellowstone.jpg"
+}
 },
 "79": {
 "ok": true,
 "source": "disk",
 "bytes": 62959,
 "title": "Sled dog",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/1/16/%22Nugget_Express%22_Dawson%2C_Yukon_Territory_%28CURTIS_565%29.jpeg",
+"credit": {
+"author": "Asahel Curtis",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:%22Nugget_Express%22_Dawson,_Yukon_Territory_(CURTIS_565).jpeg"
+}
 },
 "80": {
 "ok": true,
 "source": "disk",
 "bytes": 250452,
 "title": "Iceboat",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Vinckboons_Landscape_with_skaters.jpg/960px-Vinckboons_Landscape_with_skaters.jpg",
+"credit": {
+"author": "David Vinckboons / Possibly Adam van Breen",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Vinckboons_Landscape_with_skaters.jpg"
+}
 },
 "81": {
 "ok": true,
 "source": "disk",
 "bytes": 137463,
 "title": "Ice fishing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Ice_fisher_catching_a_fish_NB.jpg/960px-Ice_fisher_catching_a_fish_NB.jpg",
+"credit": {
+"author": "New Brunswick / Nouveau-Brunswick",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Ice_fisher_catching_a_fish_NB.jpg"
+}
 },
 "82": {
 "ok": true,
 "source": "disk",
 "bytes": 91910,
 "title": "Sledding",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Snowracer_in_Yyteri_1.jpg/960px-Snowracer_in_Yyteri_1.jpg",
+"credit": {
+"author": "kallerna",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Snowracer_in_Yyteri_1.jpg"
+}
 },
 "83": {
 "ok": true,
 "source": "disk",
 "bytes": 226365,
 "title": "Paragliding",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Paragliding_1350361.jpg/960px-Paragliding_1350361.jpg",
+"credit": {
+"author": "Nevit Dilmen ( talk )",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Paragliding_1350361.jpg"
+}
 },
 "84": {
 "ok": true,
 "source": "disk",
 "bytes": 87561,
 "title": "Hang gliding",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Hang_gliding_hyner.jpg/960px-Hang_gliding_hyner.jpg",
+"credit": {
+"author": "Audrey from USA",
+"license": "CC BY 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Hang_gliding_hyner.jpg"
+}
 },
 "85": {
 "ok": true,
 "source": "disk",
 "bytes": 290167,
 "title": "Parachuting",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Skydiver_Holding_Aircraft_Door_Before_Exit.jpg/960px-Skydiver_Holding_Aircraft_Door_Before_Exit.jpg",
+"credit": {
+"author": "Rstpch",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Skydiver_Holding_Aircraft_Door_Before_Exit.jpg"
+}
 },
 "88": {
 "ok": true,
 "source": "disk",
 "bytes": 124441,
 "title": "Powered paragliding",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Powered_Paraglider-001.jpg/960px-Powered_Paraglider-001.jpg",
+"credit": {
+"author": "Leo za1",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Powered_Paraglider-001.jpg"
+}
 },
 "89": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Skyline_de_Rio_Claro_%28cropped%29.jpg/960px-Skyline_de_Rio_Claro_%28cropped%29.jpg",
 "title": "Hot air ballooning",
-"bytes": 109196
+"bytes": 109196,
+"credit": {
+"author": "JonatasAvelino",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Skyline_de_Rio_Claro_(cropped).jpg"
+}
 },
 "90": {
 "ok": true,
 "source": "disk",
 "bytes": 117338,
 "title": "Gliding",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Glider_finishing.jpg/960px-Glider_finishing.jpg",
+"credit": {
+"author": "Sandy Hawkyard",
+"license": "GFDL",
+"licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:Glider_finishing.jpg"
+}
 },
 "91": {
 "ok": true,
 "source": "disk",
 "bytes": 61738,
 "title": "Bungee jumping",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Bill%27s_Bungy_Jump.jpg",
+"credit": {
+"author": "Spy007au ( talk )",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bill%27s_Bungy_Jump.jpg"
+}
 },
 "92": {
 "ok": true,
 "source": "disk",
 "bytes": 71724,
 "title": "Zip line",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Texas_Zip_liner_5430.JPG/960px-Texas_Zip_liner_5430.JPG",
+"credit": {
+"author": "ZipTheUsa",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Texas_Zip_liner_5430.JPG"
+}
 },
 "93": {
 "ok": true,
 "source": "commons",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/The_Big_Swing_%28258612623%29.jpeg/960px-The_Big_Swing_%28258612623%29.jpeg",
 "title": "File:The Big Swing (258612623).jpeg",
-"bytes": 222724
+"bytes": 222724,
+"credit": {
+"author": "Adrian Montes",
+"license": "CC0",
+"licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:The_Big_Swing_(258612623).jpeg"
+}
 },
 "94": {
 "ok": true,
 "source": "disk",
 "bytes": 28083,
 "title": "Formation skydiving",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Skydiving_4_way.jpg",
+"credit": {
+"author": "—",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Skydiving_4_way.jpg"
+}
 },
 "95": {
 "ok": true,
 "source": "disk",
 "bytes": 197281,
 "title": "Mountain biking",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Alexandra_Engen_2012_London_Olympics_002.jpg/960px-Alexandra_Engen_2012_London_Olympics_002.jpg",
+"credit": {
+"author": "Jahn Ekman / SFF",
+"license": "CC BY 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Alexandra_Engen_2012_London_Olympics_002.jpg"
+}
 },
 "96": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/MTB_downhill_18_Stevage.jpg/960px-MTB_downhill_18_Stevage.jpg",
 "title": "Downhill mountain biking",
-"bytes": 225233
+"bytes": 225233,
+"credit": {
+"author": "Steve Bennett",
+"license": "CC BY 2.5",
+"licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+"page": "https://commons.wikimedia.org/wiki/File:MTB_downhill_18_Stevage.jpg"
+}
 },
 "97": {
 "ok": true,
-"source": "disk",
-"bytes": 860517,
-"title": "Gravel cycling",
-"src": ""
+"source": "commons",
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Gravel_Bike_Race_-_geograph.org.uk_-_8304998.jpg/960px-Gravel_Bike_Race_-_geograph.org.uk_-_8304998.jpg",
+"title": "File:Gravel Bike Race - geograph.org.uk - 8304998.jpg",
+"bytes": 507967,
+"credit": {
+"author": "Mick Garratt",
+"license": "CC BY-SA 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gravel_Bike_Race_-_geograph.org.uk_-_8304998.jpg"
+}
 },
 "98": {
 "ok": true,
 "source": "disk",
 "bytes": 180794,
 "title": "Road cycling",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/20220424_Liege_Bastogne_Liege117_edited_by_PetarM.jpg/960px-20220424_Liege_Bastogne_Liege117_edited_by_PetarM.jpg",
+"credit": {
+"author": "Jean Housen , edited by PetarM",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:20220424_Liege_Bastogne_Liege117_edited_by_PetarM.jpg"
+}
 },
 "99": {
 "ok": true,
 "source": "disk",
 "bytes": 263969,
 "title": "Bikepacking",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/A_Bikepacking_Bike.jpg/960px-A_Bikepacking_Bike.jpg",
+"credit": {
+"author": "Htcltd",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:A_Bikepacking_Bike.jpg"
+}
 },
 "100": {
 "ok": true,
 "source": "disk",
 "bytes": 220409,
 "title": "BMX",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/f/fe/BMX_racing_action_photo.jpg",
+"credit": {
+"author": "Fabrizio Tarizzo",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:BMX_racing_action_photo.jpg"
+}
 },
 "101": {
 "ok": true,
 "source": "disk",
 "bytes": 192626,
 "title": "Cyclo-cross",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Mathieu_van_der_Poel_2020_Cyclo-cross_World_Championships.jpg/960px-Mathieu_van_der_Poel_2020_Cyclo-cross_World_Championships.jpg",
+"credit": {
+"author": "s.yuki",
+"license": "CC BY 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Mathieu_van_der_Poel_2020_Cyclo-cross_World_Championships.jpg"
+}
 },
 "102": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/3/34/CANADAENDURO.jpg",
 "title": "Enduro mountain biking",
-"bytes": 143834
+"bytes": 143834,
+"credit": {
+"author": "Cgalbreath",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:CANADAENDURO.jpg"
+}
 },
 "103": {
 "ok": true,
 "source": "disk",
 "bytes": 238869,
 "title": "Motocross",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Mundial_de_motocross.JPG/960px-Mundial_de_motocross.JPG",
+"credit": {
+"author": "Adriskala",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Mundial_de_motocross.JPG"
+}
 },
 "104": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Four_wheeler.jpg/960px-Four_wheeler.jpg",
 "title": "All-terrain vehicle",
-"bytes": 174852
+"bytes": 174852,
+"credit": {
+"author": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Tamron 28-75mm f/2.8",
+"license": "GFDL 1.2",
+"licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+"page": "https://commons.wikimedia.org/wiki/File:Four_wheeler.jpg"
+}
 },
 "105": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/Trials_court.jpg",
 "title": "Mountain bike trials",
-"bytes": 76939
+"bytes": 76939,
+"credit": {
+"author": "Jackmeek",
+"license": "CC BY 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Trials_court.jpg"
+}
 },
 "106": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Alexandra_Engen_2012_London_Olympics_002.jpg/960px-Alexandra_Engen_2012_London_Olympics_002.jpg",
 "title": "Mountain biking",
-"bytes": 197281
+"bytes": 197281,
+"credit": {
+"author": "Jahn Ekman / SFF",
+"license": "CC BY 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Alexandra_Engen_2012_London_Olympics_002.jpg"
+}
 },
 "140": {
 "ok": true,
 "source": "disk",
 "bytes": 161183,
 "title": "Longboarding",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Cruising_on_a_Board.jpg/960px-Cruising_on_a_Board.jpg",
+"credit": {
+"author": "Joseph Gage",
+"license": "CC BY-SA 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Cruising_on_a_Board.jpg"
+}
 },
 "144": {
 "ok": true,
 "source": "disk",
 "bytes": 65113,
 "title": "Rally raid",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Saharan_driving_on_the_Budapest-Bamako.jpg/960px-Saharan_driving_on_the_Budapest-Bamako.jpg",
+"credit": {
+"author": "Andrewszabo",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Saharan_driving_on_the_Budapest-Bamako.jpg"
+}
 },
 "107": {
 "ok": true,
 "source": "disk",
 "bytes": 274414,
 "title": "Triathlon",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Paris2024_-_Triathlon_-_02_-_Pont_Alexandre_III.jpg/960px-Paris2024_-_Triathlon_-_02_-_Pont_Alexandre_III.jpg",
+"credit": {
+"author": "Rz98",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Paris2024_-_Triathlon_-_02_-_Pont_Alexandre_III.jpg"
+}
 },
 "108": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Stefan_Lind_-_Ironman_70.3_Budapest_-_2014.08.23_%287%29.JPG/960px-Stefan_Lind_-_Ironman_70.3_Budapest_-_2014.08.23_%287%29.JPG",
 "title": "Ironman Triathlon",
-"bytes": 231952
+"bytes": 231952,
+"credit": {
+"author": "Derzsi Elekes Andor",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Stefan_Lind_-_Ironman_70.3_Budapest_-_2014.08.23_(7).JPG"
+}
 },
 "109": {
 "ok": true,
 "source": "disk",
 "bytes": 113606,
 "title": "Adventure racing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/FullMoonInJune2009.JPG/960px-FullMoonInJune2009.JPG",
+"credit": {
+"author": "James Heilman, MD",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:FullMoonInJune2009.JPG"
+}
 },
 "110": {
 "ok": true,
 "source": "disk",
 "bytes": 189851,
 "title": "Obstacle course racing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Obstacle_race_1.jpg/960px-Obstacle_race_1.jpg",
+"credit": {
+"author": "User:Rahzel",
+"license": "CC BY 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Obstacle_race_1.jpg"
+}
 },
 "111": {
 "ok": true,
 "source": "disk",
 "bytes": 286027,
 "title": "Parkour",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Julien_Do_parkour_in_park.jpg/960px-Julien_Do_parkour_in_park.jpg",
+"credit": {
+"author": "Gwangrung",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Julien_Do_parkour_in_park.jpg"
+}
 },
 "112": {
 "ok": true,
 "source": "disk",
 "bytes": 113602,
 "title": "Ultramarathon",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/1/10/Sahara_Race_2011.jpg",
+"credit": {
+"author": "John Doe",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Sahara_Race_2011.jpg"
+}
 },
 "113": {
-"ok": true,
-"source": "wiki",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/MDS_logo_25.png/960px-MDS_logo_25.png",
-"title": "Marathon des Sables",
-"bytes": 18669
+"ok": false,
+"blacklisted": true
 },
 "114": {
 "ok": true,
 "source": "disk",
 "bytes": 83016,
 "title": "Slacklining",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Cambridgeslackerssaf40.jpg",
+"credit": {
+"author": "Steffen A. Frost",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Cambridgeslackerssaf40.jpg"
+}
 },
 "115": {
 "ok": true,
 "source": "disk",
 "bytes": 83016,
 "title": "Slacklining",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Cambridgeslackerssaf40.jpg",
+"credit": {
+"author": "Steffen A. Frost",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Cambridgeslackerssaf40.jpg"
+}
 },
 "116": {
 "ok": true,
 "source": "disk",
 "bytes": 164164,
 "title": "Duathlon",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Rad_100425_3999_cut.jpg/960px-Rad_100425_3999_cut.jpg",
+"credit": {
+"author": "Giacomo1970 at de.wikipedia",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Rad_100425_3999_cut.jpg"
+}
 },
 "136": {
 "ok": true,
 "source": "disk",
 "bytes": 188041,
 "title": "Sandboarding",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Sandboarding_in_Dubai.jpg/960px-Sandboarding_in_Dubai.jpg",
+"credit": {
+"author": "Steven J. Weber",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sandboarding_in_Dubai.jpg"
+}
 },
 "117": {
 "ok": true,
 "source": "disk",
 "bytes": 339979,
 "title": "Camping",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Tent_camping_along_the_Sulayr_trail_in_La_Taha%2C_Sierra_Nevada_National_Park_%28DSCF5147%29.jpg/960px-Tent_camping_along_the_Sulayr_trail_in_La_Taha%2C_Sierra_Nevada_National_Park_%28DSCF5147%29.jpg",
+"credit": {
+"author": "Trougnouf (Benoit Brummer)",
+"license": "CC BY 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tent_camping_along_the_Sulayr_trail_in_La_Taha,_Sierra_Nevada_National_Park_(DSCF5147).jpg"
+}
 },
 "118": {
 "ok": true,
 "source": "disk",
 "bytes": 220223,
 "title": "Wild camping",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Wild_Camping_outside_Abbey_St_Bathans_%286782543190%29.jpg/960px-Wild_Camping_outside_Abbey_St_Bathans_%286782543190%29.jpg",
+"credit": {
+"author": "Andrew Bowden from London, United Kingdon",
+"license": "CC BY-SA 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Wild_Camping_outside_Abbey_St_Bathans_(6782543190).jpg"
+}
 },
 "119": {
 "ok": true,
 "source": "disk",
 "bytes": 98028,
 "title": "Bushcraft",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/2/21/Knife_pics_045.jpg",
+"credit": {
+"author": "Great Pink Taco at English Wikipedia",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Knife_pics_045.jpg"
+}
 },
 "121": {
 "ok": true,
 "source": "disk",
 "bytes": 530727,
 "title": "Canyoning",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Bali_canyoning.jpg/960px-Bali_canyoning.jpg",
+"credit": {
+"author": "Dleex07",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bali_canyoning.jpg"
+}
 },
 "122": {
 "ok": true,
 "source": "disk",
 "bytes": 256145,
 "title": "Overlanding",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Abenteuer_Allrad_2013_-_Unimog_437_U4000_6x6_RV_Unicat_MD52h.jpg/960px-Abenteuer_Allrad_2013_-_Unimog_437_U4000_6x6_RV_Unicat_MD52h.jpg",
+"credit": {
+"author": "Klaus Nahr from Germany",
+"license": "CC BY-SA 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Abenteuer_Allrad_2013_-_Unimog_437_U4000_6x6_RV_Unicat_MD52h.jpg"
+}
 },
 "123": {
 "ok": true,
 "source": "disk",
 "bytes": 199812,
 "title": "Polar exploration",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Peary_Sledge_Party_and_Flags_at_the_Pole.jpg/960px-Peary_Sledge_Party_and_Flags_at_the_Pole.jpg",
+"credit": {
+"author": "Robert Edwin Peary (vermutet)",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Peary_Sledge_Party_and_Flags_at_the_Pole.jpg"
+}
 },
 "124": {
 "ok": true,
 "source": "commons",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Inside_the_tropical_rainforest_%2811464713995%29.jpg/960px-Inside_the_tropical_rainforest_%2811464713995%29.jpg",
 "title": "File:Inside the tropical rainforest (11464713995).jpg",
-"bytes": 342038
+"bytes": 342038,
+"credit": {
+"author": "shankar s. from Dubai, united arab emirates",
+"license": "CC BY 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Inside_the_tropical_rainforest_(11464713995).jpg"
+}
 },
 "125": {
 "ok": true,
 "source": "commons",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Copper_Breaks_State_Park_with_the_Milky_Way_Galaxy.jpg/960px-Copper_Breaks_State_Park_with_the_Milky_Way_Galaxy.jpg",
 "title": "File:Copper Breaks State Park with the Milky Way Galaxy.jpg",
-"bytes": 219906
+"bytes": 219906,
+"credit": {
+"author": "Matthew T Rader",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Copper_Breaks_State_Park_with_the_Milky_Way_Galaxy.jpg"
+}
 },
 "126": {
 "ok": true,
 "source": "disk",
 "bytes": 268947,
 "title": "Fly fishing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Flyfishing.jpg/960px-Flyfishing.jpg",
+"credit": {
+"author": "Ziga",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Flyfishing.jpg"
+}
 },
 "127": {
 "ok": true,
 "source": "disk",
 "bytes": 1171507,
 "title": "Hammock camping",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/BurntOrangeNub%C3%A9_Small.png/960px-BurntOrangeNub%C3%A9_Small.png",
+"credit": {
+"author": "Best Gear Designs",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:BurntOrangeNub%C3%A9_Small.png"
+}
 },
 "128": {
 "ok": true,
 "source": "disk",
 "bytes": 339979,
 "title": "Camping",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Tent_camping_along_the_Sulayr_trail_in_La_Taha%2C_Sierra_Nevada_National_Park_%28DSCF5147%29.jpg/960px-Tent_camping_along_the_Sulayr_trail_in_La_Taha%2C_Sierra_Nevada_National_Park_%28DSCF5147%29.jpg",
+"credit": {
+"author": "Trougnouf (Benoit Brummer)",
+"license": "CC BY 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tent_camping_along_the_Sulayr_trail_in_La_Taha,_Sierra_Nevada_National_Park_(DSCF5147).jpg"
+}
 },
 "129": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Ebnit06061.JPG/960px-Ebnit06061.JPG",
 "title": "Trail riding",
-"bytes": 212423
+"bytes": 212423,
+"credit": {
+"author": "böhringer friedrich",
+"license": "CC BY-SA 2.5",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+"page": "https://commons.wikimedia.org/wiki/File:Ebnit06061.JPG"
+}
 },
 "130": {
-"ok": true,
-"source": "disk",
-"bytes": 26994,
-"title": "Geocaching",
-"src": ""
+"ok": false,
+"blacklisted": true
 },
 "131": {
 "ok": true,
 "source": "disk",
 "bytes": 199278,
 "title": "Foraging",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Grizzly_Bear_foraging.jpg/960px-Grizzly_Bear_foraging.jpg",
+"credit": {
+"author": "Amanda Lea",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Grizzly_Bear_foraging.jpg"
+}
 },
 "132": {
 "ok": true,
 "source": "disk",
 "bytes": 300758,
 "title": "Birdwatching",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/NMAAHC_Bird_Walk.jpg/960px-NMAAHC_Bird_Walk.jpg",
+"credit": {
+"author": "Dara Miles Wilson",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:NMAAHC_Bird_Walk.jpg"
+}
 },
 "145": {
 "ok": true,
 "source": "disk",
 "bytes": 472027,
 "title": "Scrambling",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/9/99/Scrambling_Mt._Galwey_in_Waterton_Park.jpg",
+"credit": {
+"author": "Alan Kane",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Scrambling_Mt._Galwey_in_Waterton_Park.jpg"
+}
 },
 "146": {
 "ok": true,
 "source": "disk",
 "bytes": 430383,
 "title": "Coasteering",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Mordiro.jpg/960px-Mordiro.jpg",
+"credit": {
+"author": "Rhyshuw1",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Mordiro.jpg"
+}
 },
 "147": {
 "ok": true,
 "source": "disk",
 "bytes": 138115,
 "title": "Fastpacking",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/A_view_of_Mont_Blanc_from_the_Tour_du_Mont_Blanc%2C_2007.jpg",
+"credit": {
+"author": "Ldh98",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:A_view_of_Mont_Blanc_from_the_Tour_du_Mont_Blanc,_2007.jpg"
+}
 },
 "148": {
 "ok": true,
 "source": "disk",
 "bytes": 165654,
 "title": "Peak bagging",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Goodbye_Ojos_del_Salado_%284321092032%29.jpg/960px-Goodbye_Ojos_del_Salado_%284321092032%29.jpg",
+"credit": {
+"author": "sergejf",
+"license": "CC BY-SA 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Goodbye_Ojos_del_Salado_(4321092032).jpg"
+}
 },
 "149": {
 "ok": true,
 "source": "commons",
 "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Glacier_Hiking_-_Blue_Ice.jpg",
 "title": "File:Glacier Hiking - Blue Ice.jpg",
-"bytes": 109988
+"bytes": 109988,
+"credit": {
+"author": "ArcticRafting",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Glacier_Hiking_-_Blue_Ice.jpg"
+}
 },
 "150": {
 "ok": true,
 "source": "disk",
 "bytes": 530727,
 "title": "Canyoning",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Bali_canyoning.jpg/960px-Bali_canyoning.jpg",
+"credit": {
+"author": "Dleex07",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bali_canyoning.jpg"
+}
 },
 "151": {
 "ok": true,
 "source": "commons",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/High_Trestle_Trail_in_Winter_-_Night_Headlamp_-_Madrid%2C_Iowa_%2824196836569%29.jpg/960px-High_Trestle_Trail_in_Winter_-_Night_Headlamp_-_Madrid%2C_Iowa_%2824196836569%29.jpg",
 "title": "File:High Trestle Trail in Winter - Night Headlamp - Madrid, Iowa (24196836569).jpg",
-"bytes": 123285
+"bytes": 123285,
+"credit": {
+"author": "Tony Webster from Minneapolis, Minnesota",
+"license": "CC BY-SA 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:High_Trestle_Trail_in_Winter_-_Night_Headlamp_-_Madrid,_Iowa_(24196836569).jpg"
+}
 },
 "152": {
 "ok": true,
 "source": "commons",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Mountain_running_2.jpg/960px-Mountain_running_2.jpg",
 "title": "File:Mountain running 2.jpg",
-"bytes": 347385
+"bytes": 347385,
+"credit": {
+"author": "bugflickr from Australia",
+"license": "CC BY-SA 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Mountain_running_2.jpg"
+}
 },
 "153": {
 "ok": true,
 "source": "disk",
 "bytes": 264819,
 "title": "Vertical kilometer",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/KM_Vertical_Fully_2019_Christel_Dewalle.jpg/960px-KM_Vertical_Fully_2019_Christel_Dewalle.jpg",
+"credit": {
+"author": "Johann Conus",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:KM_Vertical_Fully_2019_Christel_Dewalle.jpg"
+}
 },
 "154": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Korea_Special_Olympics_1day_18_%288452406244%29.jpg/960px-Korea_Special_Olympics_1day_18_%288452406244%29.jpg",
 "title": "Snowshoe running",
-"bytes": 185901
+"bytes": 185901,
+"credit": {
+"author": "Korea.net / Korean Culture and Information Service (Jeon Han)",
+"license": "CC BY-SA 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Korea_Special_Olympics_1day_18_(8452406244).jpg"
+}
 },
 "155": {
 "ok": true,
 "source": "disk",
 "bytes": 352375,
 "title": "Crack climbing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Klettern_im_Steinbruch_Rochlitz.jpg/960px-Klettern_im_Steinbruch_Rochlitz.jpg",
+"credit": {
+"author": "Alma",
+"license": "CC BY-SA 2.5",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+"page": "https://commons.wikimedia.org/wiki/File:Klettern_im_Steinbruch_Rochlitz.jpg"
+}
 },
 "156": {
 "ok": true,
 "source": "disk",
 "bytes": 83177,
 "title": "Aid climbing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Tatryhakowka.jpg",
+"credit": {
+"author": "Andrzej Makarczuk ( Makarczuk at pl.wikipedia )",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Tatryhakowka.jpg"
+}
 },
 "157": {
 "ok": true,
 "source": "disk",
 "bytes": 113837,
 "title": "Rope solo climbing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Wren_Industries_Silent_Partner.jpg/960px-Wren_Industries_Silent_Partner.jpg",
+"credit": {
+"author": "Aglsilva at English Wikipedia",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Wren_Industries_Silent_Partner.jpg"
+}
 },
 "158": {
 "ok": true,
 "source": "disk",
 "bytes": 508836,
 "title": "Top rope climbing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Climbers_RedRocks_Nv.JPG/960px-Climbers_RedRocks_Nv.JPG",
+"credit": {
+"author": "Jarek Tuszyński",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Climbers_RedRocks_Nv.JPG"
+}
 },
 "159": {
 "ok": true,
 "source": "disk",
 "bytes": 370431,
 "title": "Bouldering",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/9/98/Bouldering.jpg",
+"credit": {
+"author": "Ram Sripracha ( talk · contribs )",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bouldering.jpg"
+}
 },
 "160": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Fox_Glacier%2C_NZ.jpg",
 "title": "Serac",
-"bytes": 270569
+"bytes": 270569,
+"credit": {
+"author": "Chalky Lives",
+"license": "CC BY-SA 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Fox_Glacier,_NZ.jpg"
+}
 },
 "161": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/2/23/AlpackaANWR.jpg",
 "title": "Packraft",
-"bytes": 44319
+"bytes": 44319,
+"credit": {
+"author": "The original uploader was Valorgate at English Wikipedia .",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:AlpackaANWR.jpg"
+}
 },
 "162": {
 "ok": true,
 "source": "disk",
 "bytes": 79893,
 "title": "Riverboarding",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/7/75/KernRiverboarding01.jpg",
+"credit": {
+"author": "[Alex Koutzoukis http://en.wikipedia.org/wiki/User_talk:Coolmtnbiker048 ]",
+"license": "CC BY-SA 2.5",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+"page": "https://commons.wikimedia.org/wiki/File:KernRiverboarding01.jpg"
+}
 },
 "163": {
 "ok": true,
 "source": "disk",
 "bytes": 96617,
 "title": "Surf ski",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/JRH16683.jpg/960px-JRH16683.jpg",
+"credit": {
+"author": "Surfski Family",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:JRH16683.jpg"
+}
 },
 "164": {
 "ok": true,
 "source": "disk",
 "bytes": 130915,
 "title": "Outrigger boat",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Samudra_Raksa_dari_depan%2C_dengan_layar_terkembang_seperti_sayap_angsa.jpg/960px-Samudra_Raksa_dari_depan%2C_dengan_layar_terkembang_seperti_sayap_angsa.jpg",
+"credit": {
+"author": "Phillip Beale (photograph) Yusi Avianto Pareanom (book) Publisher: Kementeria…",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Samudra_Raksa_dari_depan,_dengan_layar_terkembang_seperti_sayap_angsa.jpg"
+}
 },
 "165": {
 "ok": true,
 "source": "disk",
 "bytes": 124308,
 "title": "Wakesurfing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Wakesurfing%2C_Niederkassel_%28LRM_20240630_132142%29.jpg/960px-Wakesurfing%2C_Niederkassel_%28LRM_20240630_132142%29.jpg",
+"credit": {
+"author": "Matti Blume",
+"license": "CC BY-SA",
+"licenseUrl": "//commons.wikimedia.org/wiki/File:Wakesurfing,_Niederkassel_(LRM_20240630_132142).jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Wakesurfing,_Niederkassel_(LRM_20240630_132142).jpg"
+}
 },
 "166": {
 "ok": true,
 "source": "disk",
 "bytes": 93760,
 "title": "Kneeboarding (towsport)",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Kneeboard_backflip.webm/960px--Kneeboard_backflip.webm.jpg",
+"credit": {
+"author": "Jake",
+"license": "CC BY 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Kneeboard_backflip.webm"
+}
 },
 "167": {
 "ok": true,
 "source": "disk",
 "bytes": 362744,
 "title": "Barefoot skiing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Barefoot_skiing.jpg/960px-Barefoot_skiing.jpg",
+"credit": {
+"author": "Jergensen at English Wikipedia",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Barefoot_skiing.jpg"
+}
 },
 "168": {
 "ok": true,
 "source": "disk",
 "bytes": 121939,
 "title": "Flyboard",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Flyboard_Lesson_-_Merritt_Island_FL.jpg/960px-Flyboard_Lesson_-_Merritt_Island_FL.jpg",
+"credit": {
+"author": "Rusty Clark from merritt usland FLA",
+"license": "CC BY 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Flyboard_Lesson_-_Merritt_Island_FL.jpg"
+}
 },
 "169": {
 "ok": true,
 "source": "disk",
 "bytes": 207078,
 "title": "Jet ski",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Couple_of_teenagers_riding_a_jetski_splashing_on_the_Mekong_in_Laos.jpg/960px-Couple_of_teenagers_riding_a_jetski_splashing_on_the_Mekong_in_Laos.jpg",
+"credit": {
+"author": "Basile Morin",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Couple_of_teenagers_riding_a_jetski_splashing_on_the_Mekong_in_Laos.jpg"
+}
 },
 "170": {
 "ok": true,
 "source": "disk",
 "bytes": 77457,
 "title": "Dinghy racing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Newport_Harbor_High_School_sailing_team_photo_Don_Ramey_Logan.jpg",
+"credit": {
+"author": "Don Ramey Logan",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Newport_Harbor_High_School_sailing_team_photo_Don_Ramey_Logan.jpg"
+}
 },
 "171": {
 "ok": true,
 "source": "disk",
 "bytes": 222761,
 "title": "River surfing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Eisbach_die_Welle_Surfer.JPG/960px-Eisbach_die_Welle_Surfer.JPG",
+"credit": {
+"author": "Usien",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Eisbach_die_Welle_Surfer.JPG"
+}
 },
 "172": {
 "ok": true,
 "source": "disk",
 "bytes": 157853,
 "title": "Canoe marathon",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/ECA_Canoe_Marathon_European_Championships_2017_-_78.jpg/960px-ECA_Canoe_Marathon_European_Championships_2017_-_78.jpg",
+"credit": {
+"author": "Harpagornis",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:ECA_Canoe_Marathon_European_Championships_2017_-_78.jpg"
+}
 },
 "173": {
 "ok": true,
 "source": "disk",
 "bytes": 131235,
 "title": "Wakeskating",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Keaton_vflip.JPG/960px-Keaton_vflip.JPG",
+"credit": {
+"author": "Richard Bordeaux",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Keaton_vflip.JPG"
+}
 },
 "174": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Kitesurfing_Sotavento.jpg/960px-Kitesurfing_Sotavento.jpg",
 "title": "Kiteboarding",
-"bytes": 132572
+"bytes": 132572,
+"credit": {
+"author": "Chrumps",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Kitesurfing_Sotavento.jpg"
+}
 },
 "175": {
 "ok": true,
 "source": "commons",
 "src": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Jeff_Rowley_Big_Wave_Surfer_Bottom_turn_Photo_Jaws_Peahi_by_Xvolution_Media_-_Flickr_-_Jeff_Rowley_Big_Wave_Surfer.jpg",
 "title": "File:Jeff Rowley Big Wave Surfer Bottom turn Photo Jaws Peahi by Xvolution Media - Flickr - Jeff Rowley Big Wave Surfer.jpg",
-"bytes": 98630
+"bytes": 98630,
+"credit": {
+"author": "Jeff Rowley",
+"license": "CC BY 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Jeff_Rowley_Big_Wave_Surfer_Bottom_turn_Photo_Jaws_Peahi_by_Xvolution_Media_-_Flickr_-_Jeff_Rowley_Big_Wave_Surfer.jpg"
+}
 },
 "176": {
 "ok": true,
 "source": "disk",
 "bytes": 189224,
 "title": "Tow-in surfing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Lighthouse_overlooking_the_waves_%28Unsplash%29.jpg/960px-Lighthouse_overlooking_the_waves_%28Unsplash%29.jpg",
+"credit": {
+"author": "Rob Bye robertbye",
+"license": "CC0",
+"licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Lighthouse_overlooking_the_waves_(Unsplash).jpg"
+}
 },
 "177": {
 "ok": true,
 "source": "disk",
 "bytes": 142877,
 "title": "Land sailing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sail_wagon_edit1.jpg/960px-Sail_wagon_edit1.jpg",
+"credit": {
+"author": "Bain News Service",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Sail_wagon_edit1.jpg"
+}
 },
 "178": {
 "ok": true,
 "source": "disk",
 "bytes": 167155,
 "title": "Kite landboarding",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Kite_Landboarderr_On_Southsea_Common_BB.jpg/960px-Kite_Landboarderr_On_Southsea_Common_BB.jpg",
+"credit": {
+"author": "This image photographed by Brian Burnell with permission was uploaded to Comm…",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Kite_Landboarderr_On_Southsea_Common_BB.jpg"
+}
 },
 "179": {
 "ok": true,
 "source": "disk",
 "bytes": 245590,
 "title": "Rebreather diving",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/5/5d/USMC_combatant_diving_%282nd_Recon_Bn%29.jpg",
+"credit": {
+"author": "RekonDog",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:USMC_combatant_diving_(2nd_Recon_Bn).jpg"
+}
 },
 "180": {
 "ok": true,
-"source": "disk",
-"bytes": 11663,
-"title": "Drift diving",
-"src": ""
+"source": "commons",
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Royal_Navy_Diver_MOD_45152205.jpg/960px-Royal_Navy_Diver_MOD_45152205.jpg",
+"title": "File:Royal Navy Diver MOD 45152205.jpg",
+"bytes": 182952,
+"credit": {
+"author": "LA(Phot) Dave Jenkins",
+"license": "OGL v1.0",
+"licenseUrl": "http://NationalArchives.gov.uk/doc/open-government-licence/version/1/",
+"page": "https://commons.wikimedia.org/wiki/File:Royal_Navy_Diver_MOD_45152205.jpg"
+}
 },
 "181": {
 "ok": true,
 "source": "commons",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Nudibranch_Nembrotha_Chamberlaini_%28227479729%29.jpeg/960px-Nudibranch_Nembrotha_Chamberlaini_%28227479729%29.jpeg",
 "title": "File:Nudibranch Nembrotha Chamberlaini (227479729).jpeg",
-"bytes": 55756
+"bytes": 55756,
+"credit": {
+"author": "Kris Mikael Krister",
+"license": "CC BY 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Nudibranch_Nembrotha_Chamberlaini_(227479729).jpeg"
+}
 },
 "182": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Ca%C3%B1%C3%B3n_Silfra%2C_Parque_Nacional_de_%C3%9Eingvellir%2C_Su%C3%B0urland%2C_Islandia%2C_2014-08-16%2C_DD_056.JPG/960px-Ca%C3%B1%C3%B3n_Silfra%2C_Parque_Nacional_de_%C3%9Eingvellir%2C_Su%C3%B0urland%2C_Islandia%2C_2014-08-16%2C_DD_056.JPG",
 "title": "Silfra",
-"bytes": 249206
+"bytes": 249206,
+"credit": {
+"author": "Diego Delso",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Ca%C3%B1%C3%B3n_Silfra,_Parque_Nacional_de_%C3%9Eingvellir,_Su%C3%B0urland,_Islandia,_2014-08-16,_DD_056.JPG"
+}
 },
 "184": {
 "ok": true,
 "source": "disk",
 "bytes": 103685,
 "title": "Telemark skiing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Telemark_skiing_Lyngen_Alpen_Arnoya_skitor.jpg/960px-Telemark_skiing_Lyngen_Alpen_Arnoya_skitor.jpg",
+"credit": {
+"author": "Funcarver116",
+"license": "CC0",
+"licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Telemark_skiing_Lyngen_Alpen_Arnoya_skitor.jpg"
+}
 },
 "185": {
 "ok": true,
 "source": "disk",
 "bytes": 460615,
 "title": "Speed skiing",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Velocity_Challenge_-_World_Cup_speed_skiing_-_anyone_care_to_try_going_180_km-hr.%3F%3F%3F_%2815677229281%29.jpg/960px-Velocity_Challenge_-_World_Cup_speed_skiing_-_anyone_care_to_try_going_180_km-hr.%3F%3F%3F_%2815677229281%29.jpg",
+"credit": {
+"author": "Murray Foubister",
+"license": "CC BY-SA 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Velocity_Challenge_-_World_Cup_speed_skiing_-_anyone_care_to_try_going_180_km-hr.%3F%3F%3F_(15677229281).jpg"
+}
 },
 "186": {
-"ok": true,
-"source": "wiki",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Patent_Manaresi_splitboard.webp/960px-Patent_Manaresi_splitboard.webp.png",
-"title": "Splitboard",
-"bytes": 302520
+"ok": false,
+"blacklisted": true
 },
 "187": {
 "ok": true,
 "source": "disk",
 "bytes": 64545,
 "title": "Snowboard cross",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/0/0a/BoarderX.JPG",
+"credit": {
+"author": "Snowboarder",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:BoarderX.JPG"
+}
 },
 "188": {
 "ok": true,
 "source": "disk",
 "bytes": 170308,
 "title": "Ski cross",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Lillehammer_2016_-_Ladies_Ski_Cross_-_Abigail_Zagnoli%2C_Dana_Vovk_and_Klara_Kasparova.jpg/960px-Lillehammer_2016_-_Ladies_Ski_Cross_-_Abigail_Zagnoli%2C_Dana_Vovk_and_Klara_Kasparova.jpg",
+"credit": {
+"author": "Clément Bucco-Lechat",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Lillehammer_2016_-_Ladies_Ski_Cross_-_Abigail_Zagnoli,_Dana_Vovk_and_Klara_Kasparova.jpg"
+}
 },
 "189": {
 "ok": true,
 "source": "disk",
 "bytes": 116597,
 "title": "Tour skating",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Gasplakeskate.jpg/960px-Gasplakeskate.jpg",
+"credit": {
+"author": "Ddermott",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gasplakeskate.jpg"
+}
 },
 "190": {
 "ok": true,
 "source": "commons",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Nordic_skating_on_Upper_Reed_Lake.jpg/960px-Nordic_skating_on_Upper_Reed_Lake.jpg",
 "title": "File:Nordic skating on Upper Reed Lake.jpg",
-"bytes": 318451
+"bytes": 318451,
+"credit": {
+"author": "Mudflattop",
+"license": "CC BY 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Nordic_skating_on_Upper_Reed_Lake.jpg"
+}
 },
 "191": {
 "ok": true,
-"source": "disk",
+"source": "wiki-search",
+"src": "https://upload.wikimedia.org/wikipedia/commons/3/39/Picswiss_BE-96-41_Airboard_in_Fahrt_auf_dem_Schlittelweg_Lenk.jpg",
+"title": "Airboard (sled)",
 "bytes": 41290,
-"title": "(search/none)",
-"src": ""
+"credit": {
+"author": "Roland Zumbühl ( Picswiss ), Arlesheim ( Commons:Picswiss project )",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Picswiss_BE-96-41_Airboard_in_Fahrt_auf_dem_Schlittelweg_Lenk.jpg"
+}
 },
 "192": {
 "ok": true,
 "source": "commons",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Reindeer_race.jpg/960px-Reindeer_race.jpg",
 "title": "File:Reindeer race.jpg",
-"bytes": 195911
+"bytes": 195911,
+"credit": {
+"author": "Harald Groven",
+"license": "CC BY-SA 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Reindeer_race.jpg"
+}
 },
 "193": {
 "ok": true,
 "source": "disk",
 "bytes": 181793,
 "title": "Skijoring",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Leadville_Ski_Joring.jpg/960px-Leadville_Ski_Joring.jpg",
+"credit": {
+"author": "Kaila Angello",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Leadville_Ski_Joring.jpg"
+}
 },
 "194": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Huntair.pathfinder.arp.jpg/960px-Huntair.pathfinder.arp.jpg",
 "title": "Ultralight aviation",
-"bytes": 123779
+"bytes": 123779,
+"credit": {
+"author": "Arpingstone",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Huntair.pathfinder.arp.jpg"
+}
 },
 "195": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Frecce_Tricolori_2022.jpg/960px-Frecce_Tricolori_2022.jpg",
 "title": "Aerobatics",
-"bytes": 163149
+"bytes": 163149,
+"credit": {
+"author": "Quirinale",
+"license": "Attribution",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Frecce_Tricolori_2022.jpg"
+}
 },
 "196": {
 "ok": true,
 "source": "wiki-search",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Skydiver_Holding_Aircraft_Door_Before_Exit.jpg/960px-Skydiver_Holding_Aircraft_Door_Before_Exit.jpg",
 "title": "Parachuting",
-"bytes": 290167
+"bytes": 290167,
+"credit": {
+"author": "Rstpch",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Skydiver_Holding_Aircraft_Door_Before_Exit.jpg"
+}
 },
 "197": {
 "ok": true,
 "source": "disk",
 "bytes": 194512,
 "title": "Canopy piloting",
-"src": ""
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Swoop_%282179543700%29.jpg/960px-Swoop_%282179543700%29.jpg",
+"credit": {
+"author": "Oskari Kettunen from Helsinki, Finland",
+"license": "CC BY 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Swoop_(2179543700).jpg"
+}
 },
 "198": {
 "ok": true,
 "source": "commons",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Parasailing_in_Prasonisi._Rhodes%2C_Greece.jpg/960px-Parasailing_in_Prasonisi._Rhodes%2C_Greece.jpg",
 "title": "File:Parasailing in Prasonisi. Rhodes, Greece.jpg",
-"bytes": 90950
+"bytes": 90950,
+"credit": {
+"author": "Ввласенко",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Parasailing_in_Prasonisi._Rhodes,_Greece.jpg"
+}
 },
 "199": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/en/8/88/Executing_a_turn_with_a_speedflyer_on_a_summer_day.jpg",
 "title": "Speed flying and speed riding",
-"bytes": 166713
+"bytes": 166713,
+"credit": {
+"author": "Pastelitodepapa",
+"license": "CC0",
+"licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://en.wikipedia.org/wiki/File:Executing_a_turn_with_a_speedflyer_on_a_summer_day.jpg"
+}
 },
 "200": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/RopeJump_160m_free_fall%2C_Aiglun%2C_France.webm/960px--RopeJump_160m_free_fall%2C_Aiglun%2C_France.webm.jpg",
 "title": "Rope jumping",
-"bytes": 154277
+"bytes": 154277,
+"credit": {
+"author": "KlemanGellek",
+"license": "CC BY 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:RopeJump_160m_free_fall,_Aiglun,_France.webm"
+}
 },
 "201": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Kite_surfing_Oahu.jpg/960px-Kite_surfing_Oahu.jpg",
 "title": "Power kite",
-"bytes": 87175
+"bytes": 87175,
+"credit": {
+"author": "Eric Guinther",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Kite_surfing_Oahu.jpg"
+}
 },
 "202": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/VTT-Dirt.jpg/960px-VTT-Dirt.jpg",
 "title": "Dirt jumping",
-"bytes": 300320
+"bytes": 300320,
+"credit": {
+"author": "Downhill911",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:VTT-Dirt.jpg"
+}
 },
 "203": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Pump_Track.jpg/960px-Pump_Track.jpg",
 "title": "Pump track",
-"bytes": 206284
+"bytes": 206284,
+"credit": {
+"author": "MantaFango",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Pump_Track.jpg"
+}
 },
 "204": {
 "ok": true,
 "source": "wiki-search",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Fat_bike.jpg/960px-Fat_bike.jpg",
 "title": "Fatbike",
-"bytes": 217518
+"bytes": 217518,
+"credit": {
+"author": "Anthony DeLorenzo https://www.flickr.com/photos/delorenzo/",
+"license": "CC BY-SA 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Fat_bike.jpg"
+}
 },
 "206": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/c/c6/2001gga08.jpg",
 "title": "Street luge",
-"bytes": 59466
+"bytes": 59466,
+"credit": {
+"author": "The original uploader was Dave.ca at English Wikipedia .",
+"license": "CC BY-SA 2.5",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+"page": "https://commons.wikimedia.org/wiki/File:2001gga08.jpg"
+}
 },
 "207": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Mountainboard1.jpg/960px-Mountainboard1.jpg",
 "title": "Mountainboarding",
-"bytes": 267122
+"bytes": 267122,
+"credit": {
+"author": "DLangrish (English Wikipedia User Name)",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Mountainboard1.jpg"
+}
 },
 "208": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Rollski-a.jpg",
 "title": "Roller skiing",
-"bytes": 31999
+"bytes": 31999,
+"credit": {
+"author": "User:Ot",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Rollski-a.jpg"
+}
 },
 "209": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Wednesday_Night_Skate_NYC-WNS_NYC_2022-06-29-Skating_into_Manhattanhenge-IMG_2069-FRD.webm/960px--Wednesday_Night_Skate_NYC-WNS_NYC_2022-06-29-Skating_into_Manhattanhenge-IMG_2069-FRD.webm.jpg",
 "title": "Inline skating",
-"bytes": 150018
+"bytes": 150018,
+"credit": {
+"author": "Fred Hsu on en.wikipedia",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Wednesday_Night_Skate_NYC-WNS_NYC_2022-06-29-Skating_into_Manhattanhenge-IMG_2069-FRD.webm"
+}
 },
 "210": {
 "ok": true,
 "source": "wiki-search",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Alexandra_Engen_2012_London_Olympics_002.jpg/960px-Alexandra_Engen_2012_London_Olympics_002.jpg",
 "title": "Mountain biking",
-"bytes": 197281
+"bytes": 197281,
+"credit": {
+"author": "Jahn Ekman / SFF",
+"license": "CC BY 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Alexandra_Engen_2012_London_Olympics_002.jpg"
+}
 },
 "211": {
 "ok": true,
 "source": "wiki-search",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Saharan_driving_on_the_Budapest-Bamako.jpg/960px-Saharan_driving_on_the_Budapest-Bamako.jpg",
 "title": "Rally raid",
-"bytes": 65113
+"bytes": 65113,
+"credit": {
+"author": "Andrewszabo",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Saharan_driving_on_the_Budapest-Bamako.jpg"
+}
 },
 "212": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Julien_Do_parkour_in_park.jpg/960px-Julien_Do_parkour_in_park.jpg",
 "title": "Parkour",
-"bytes": 286027
+"bytes": 286027,
+"credit": {
+"author": "Gwangrung",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Julien_Do_parkour_in_park.jpg"
+}
 },
 "213": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/9/9d/XTERRA_-_Fort_Custer%2C_2008.jpg",
 "title": "Cross triathlon",
-"bytes": 92292
+"bytes": 92292,
+"credit": {
+"author": "Battle Creek CVB",
+"license": "CC BY 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:XTERRA_-_Fort_Custer,_2008.jpg"
+}
 },
 "214": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Mountain_bike_orienteer_1_-_Meehan_Range.jpg/960px-Mountain_bike_orienteer_1_-_Meehan_Range.jpg",
 "title": "Mountain bike orienteering",
-"bytes": 294850
+"bytes": 294850,
+"credit": {
+"author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Mountain_bike_orienteer_1_-_Meehan_Range.jpg"
+}
 },
 "215": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Lob-fran.jpg/960px-Lob-fran.jpg",
 "title": "Ski orienteering",
-"bytes": 179599
+"bytes": 179599,
+"credit": {
+"author": "Puco at Slovak Wikipedia",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Lob-fran.jpg"
+}
 },
 "216": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Silek_Lanyah_2020_-_Two_men_performing_martial_art_in_a_stream.jpg/960px-Silek_Lanyah_2020_-_Two_men_performing_martial_art_in_a_stream.jpg",
 "title": "Mud sports",
-"bytes": 312843
+"bytes": 312843,
+"credit": {
+"author": "Dody Guci",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Silek_Lanyah_2020_-_Two_men_performing_martial_art_in_a_stream.jpg"
+}
 },
 "217": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Defense.gov_photo_essay_110724-D-BC253-926.jpg/960px-Defense.gov_photo_essay_110724-D-BC253-926.jpg",
 "title": "Aquathlon",
-"bytes": 189332
+"bytes": 189332,
+"credit": {
+"author": "Fred W. Baker III",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_110724-D-BC253-926.jpg"
+}
 },
 "218": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/20180610_100612_6S4A6802_CA_%2828094621947%29.jpg/500px-20180610_100612_6S4A6802_CA_%2828094621947%29.jpg",
 "title": "Tower running",
-"bytes": 82237
+"bytes": 82237,
+"credit": {
+"author": "ARQUE e.V.",
+"license": "CC BY 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:20180610_100612_6S4A6802_CA_(28094621947).jpg"
+}
 },
 "219": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Cambridgeslackerssaf40.jpg",
 "title": "Slacklining",
-"bytes": 83016
+"bytes": 83016,
+"credit": {
+"author": "Steffen A. Frost",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Cambridgeslackerssaf40.jpg"
+}
 },
 "220": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Flyfishing.jpg/960px-Flyfishing.jpg",
 "title": "Fly fishing",
-"bytes": 268947
+"bytes": 268947,
+"credit": {
+"author": "Ziga",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Flyfishing.jpg"
+}
 },
 "221": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/171114-F-LS255-0011.JPG/960px-171114-F-LS255-0011.JPG",
 "title": "Bowhunting",
-"bytes": 247116
+"bytes": 247116,
+"credit": {
+"author": "U.S. Air Force photo by Todd Cromar",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:171114-F-LS255-0011.JPG"
+}
 },
 "223": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Wildlife_photography.jpg/960px-Wildlife_photography.jpg",
 "title": "Wildlife photography",
-"bytes": 349561
+"bytes": 349561,
+"credit": {
+"author": "gerhard kremer",
+"license": "CC BY-SA 4.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Wildlife_photography.jpg"
+}
 },
 "224": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/5/59/Kayak_fishing_at_Okmulgee_Lake.jpg",
 "title": "Kayak fishing",
-"bytes": 115463
+"bytes": 115463,
+"credit": {
+"author": "Thomas & Dianne Jones",
+"license": "CC BY 2.0",
+"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Kayak_fishing_at_Okmulgee_Lake.jpg"
+}
 },
 "225": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a1/Grobian_survey.jpg/960px-Grobian_survey.jpg",
 "title": "Cave survey",
-"bytes": 80725
+"bytes": 80725,
+"credit": {
+"author": "Ian mckenzie ( talk )",
+"license": "CC-BY-SA-3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://en.wikipedia.org/wiki/File:Grobian_survey.jpg"
+}
 },
 "226": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Astronaut_survival_training_-_GPN-2006-000028.jpg/960px-Astronaut_survival_training_-_GPN-2006-000028.jpg",
 "title": "Survival skills",
-"bytes": 234488
+"bytes": 234488,
+"credit": {
+"author": "NASA",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Astronaut_survival_training_-_GPN-2006-000028.jpg"
+}
 },
 "227": {
 "ok": true,
 "source": "wiki-search",
 "src": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Quinzy.jpg",
 "title": "Quinzhee",
-"bytes": 17223
+"bytes": 17223,
+"credit": {
+"author": "No machine-readable author provided. Ssavoie assumed (based on copyright clai…",
+"license": "Public domain",
+"licenseUrl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Quinzy.jpg"
+}
 },
 "228": {
 "ok": true,
 "source": "wiki",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Sabi_sabi_game_drive.jpg/960px-Sabi_sabi_game_drive.jpg",
 "title": "Safari",
-"bytes": 290767
+"bytes": 290767,
+"credit": {
+"author": "EDUARDO SORTICA",
+"license": "CC BY-SA 3.0",
+"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Sabi_sabi_game_drive.jpg"
+}
 }
 }
